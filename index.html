@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mental Health Test</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #111;
+  color: white;
+  padding: 20px;
+}
+.container {
+  max-width: 800px;
+  margin: auto;
+  background: #222;
+  padding: 20px;
+  border-radius: 10px;
+}
+button {
+  padding: 10px 15px;
+  margin-top: 10px;
+  background: #4CAF50;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+button:hover { background: #45a049; }
+.result {
+  margin-top: 20px;
+  padding: 20px;
+  background: #333;
+  border-radius: 10px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h2>Mental Health Test</h2>
+<form id="quizForm">
+
+<!-- QUESTIONS START -->
+
+<div>
+<p><b>1. Autism is often associated with:</b></p>
+<input type="radio" name="q1" value="A"> A) Complete lack of emotion<br>
+<input type="radio" name="q1" value="B"> B) High risk of drowning due to water fixation<br>
+<input type="radio" name="q1" value="C"> C) Extreme aggression only<br>
+<input type="radio" name="q1" value="D"> D) None of the above<br>
+</div>
+
+<div>
+<p><b>2. Bipolar disorder mainly involves:</b></p>
+<input type="radio" name="q2" value="A"> A) Hallucinations only<br>
+<input type="radio" name="q2" value="B"> B) Mood swings between mania and depression<br>
+<input type="radio" name="q2" value="C"> C) Lack of empathy<br>
+<input type="radio" name="q2" value="D"> D) Water fixation<br>
+</div>
+
+<div>
+<p><b>3. Antisocial Personality Disorder is characterized by:</b></p>
+<input type="radio" name="q3" value="A"> A) Avoiding social situations<br>
+<input type="radio" name="q3" value="B"> B) Violating rights of others and lack of remorse<br>
+<input type="radio" name="q3" value="C"> C) Obsession with cleanliness<br>
+<input type="radio" name="q3" value="D"> D) Hyperactivity<br>
+</div>
+
+<div>
+<p><b>4. Schizophrenia includes which symptom?</b></p>
+<input type="radio" name="q4" value="A"> A) Hallucinations and delusions<br>
+<input type="radio" name="q4" value="B"> B) Water fascination<br>
+<input type="radio" name="q4" value="C"> C) Only depression<br>
+<input type="radio" name="q4" value="D"> D) Excessive energy<br>
+</div>
+
+<div>
+<p><b>5. A definition of a mental condition is:</b></p>
+<input type="radio" name="q5" value="A"> A) A physical injury<br>
+<input type="radio" name="q5" value="B"> B) A disturbance in thoughts, emotions, or behavior<br>
+<input type="radio" name="q5" value="C"> C) A temporary mood<br>
+<input type="radio" name="q5" value="D"> D) None of the above<br>
+</div>
+
+<div>
+<p><b>6. Autism symptoms usually include:</b></p>
+<input type="radio" name="q6" value="A"> A) Social communication challenges<br>
+<input type="radio" name="q6" value="B"> B) High mania episodes<br>
+<input type="radio" name="q6" value="C"> C) Criminal thinking<br>
+<input type="radio" name="q6" value="D"> D) Delusions<br>
+</div>
+
+<div>
+<p><b>7. Bipolar mania includes:</b></p>
+<input type="radio" name="q7" value="A"> A) Slow speech and low energy<br>
+<input type="radio" name="q7" value="B"> B) High energy, impulsivity, risky behavior<br>
+<input type="radio" name="q7" value="C"> C) Lack of awareness of surroundings<br>
+<input type="radio" name="q7" value="D"> D) Avoiding water<br>
+</div>
+
+<div>
+<p><b>8. A person who shows no remorse after hurting others may have:</b></p>
+<input type="radio" name="q8" value="A"> A) Depression<br>
+<input type="radio" name="q8" value="B"> B) Antisocial Personality Disorder<br>
+<input type="radio" name="q8" value="C"> C) Autism<br>
+<input type="radio" name="q8" value="D"> D) Anxiety<br>
+</div>
+
+<div>
+<p><b>9. A common schizophrenia symptom is:</b></p>
+<input type="radio" name="q9" value="A"> A) Flashbacks<br>
+<input type="radio" name="q9" value="B"> B) Delusions (false beliefs)<br>
+<input type="radio" name="q9" value="C"> C) Water obsession<br>
+<input type="radio" name="q9" value="D"> D) Hyperfocus<br>
+</div>
+
+<div>
+<p><b>10. Autism affects a person by:</b></p>
+<input type="radio" name="q10" value="A"> A) Making them violent<br>
+<input type="radio" name="q10" value="B"> B) Changing communication, behavior, and sensory processing<br>
+<input type="radio" name="q10" value="C"> C) Causing hallucinations<br>
+<input type="radio" name="q10" value="D"> D) None of these<br>
+</div>
+
+<!-- SCENARIO QUESTIONS -->
+
+<div>
+<p><b>11. Scenario: A person hears voices telling them to avoid police. What condition?</b></p>
+<input type="radio" name="q11" value="A"> A) Autism<br>
+<input type="radio" name="q11" value="B"> B) Schizophrenia<br>
+<input type="radio" name="q11" value="C"> C) Bipolar depression<br>
+<input type="radio" name="q11" value="D"> D) None<br>
+</div>
+
+<div>
+<p><b>12. Scenario: A child repeatedly stims, avoids eye contact, and loves water. Condition?</b></p>
+<input type="radio" name="q12" value="A"> A) PTSD<br>
+<input type="radio" name="q12" value="B"> B) Autism<br>
+<input type="radio" name="q12" value="C"> C) Antisocial Personality Disorder<br>
+<input type="radio" name="q12" value="D"> D) Bipolar mania<br>
+</div>
+
+<div>
+<p><b>13. Scenario: A person cycles between extreme energy and deep depression.</b></p>
+<input type="radio" name="q13" value="A"> A) Bipolar Disorder<br>
+<input type="radio" name="q13" value="B"> B) Autism<br>
+<input type="radio" name="q13" value="C"> C) Schizophrenia<br>
+<input type="radio" name="q13" value="D"> D) Anxiety<br>
+</div>
+
+<div>
+<p><b>14. Scenario: A person manipulates others, lies, and feels no guilt.</b></p>
+<input type="radio" name="q14" value="A"> A) Antisocial Personality Disorder<br>
+<input type="radio" name="q14" value="B"> B) Autism<br>
+<input type="radio" name="q14" value="C"> C) Bipolar<br>
+<input type="radio" name="q14" value="D"> D) Schizophrenia<br>
+</div>
+
+<div>
+<p><b>15. Scenario: A teenager sees shadows following him everywhere.</b></p>
+<input type="radio" name="q15" value="A"> A) Anxiety<br>
+<input type="radio" name="q15" value="B"> B) Autism<br>
+<input type="radio" name="q15" value="C"> C) Schizophrenia<br>
+<input type="radio" name="q15" value="D"> D) Mania<br>
+</div>
+
+<!-- MORE QUESTIONS -->
+
+<div>
+<p><b>16. What does “symptoms” mean?</b></p>
+<input type="radio" name="q16" value="A"> A) Physical appearance<br>
+<input type="radio" name="q16" value="B"> B) Signs or features of a disorder<br>
+<input type="radio" name="q16" value="C"> C) Personality traits<br>
+<input type="radio" name="q16" value="D"> D) None<br>
+</div>
+
+<div>
+<p><b>17. Autism may affect sensory processing, meaning:</b></p>
+<input type="radio" name="q17" value="A"> A) They see ghosts<br>
+<input type="radio" name="q17" value="B"> B) Loud sounds, textures, or lights may overwhelm them<br>
+<input type="radio" name="q17" value="C"> C) They hear voices<br>
+<input type="radio" name="q17" value="D"> D) They experience mania<br>
+</div>
+
+<div>
+<p><b>18. Bipolar depression includes:</b></p>
+<input type="radio" name="q18" value="A"> A) High energy<br>
+<input type="radio" name="q18" value="B"> B) Low energy, sadness, hopelessness<br>
+<input type="radio" name="q18" value="C"> C) Water fixation<br>
+<input type="radio" name="q18" value="D"> D) Violent behavior<br>
+</div>
+
+<div>
+<p><b>19. Antisocial Personality Disorder affects people by:</b></p>
+<input type="radio" name="q19" value="A"> A) Causing empathy and kindness<br>
+<input type="radio" name="q19" value="B"> B) Decreasing remorse and increasing rule violation<br>
+<input type="radio" name="q19" value="C"> C) Creating hallucinations<br>
+<input type="radio" name="q19" value="D"> D) None<br>
+</div>
+
+<div>
+<p><b>20. Schizophrenia affects the mind by:</b></p>
+<input type="radio" name="q20" value="A"> A) Causing delusions, disorganized thinking<br>
+<input type="radio" name="q20" value="B"> B) Creating obsession with water<br>
+<input type="radio" name="q20" value="C"> C) Making someone emotionless<br>
+<input type="radio" name="q20" value="D"> D) None<br>
+</div>
+
+<!-- MORE SCENARIOS -->
+
+<div>
+<p><b>21. Scenario: A person repeats phrases over and over (“echolalia”). Condition?</b></p>
+<input type="radio" name="q21" value="A"> A) Autism<br>
+<input type="radio" name="q21" value="B"> B) Bipolar<br>
+<input type="radio" name="q21" value="C"> C) PTSD<br>
+<input type="radio" name="q21" value="D"> D) Schizophrenia<br>
+</div>
+
+<div>
+<p><b>22. Scenario: Someone believes the government implanted a chip in their brain.</b></p>
+<input type="radio" name="q22" value="A"> A) Mania<br>
+<input type="radio" name="q22" value="B"> B) Schizophrenia<br>
+<input type="radio" name="q22" value="C"> C) Autism<br>
+<input type="radio" name="q22" value="D"> D) ADD<br>
+</div>
+
+<div>
+<p><b>23. Scenario: A child likes to line up toys, avoids social interaction.</b></p>
+<input type="radio" name="q23" value="A"> A) Autism<br>
+<input type="radio" name="q23" value="B"> B) Bipolar<br>
+<input type="radio" name="q23" value="C"> C) Antisocial PD<br>
+<input type="radio" name="q23" value="D"> D) None<br>
+</div>
+
+<div>
+<p><b>24. Scenario: Someone steals constantly and shows no guilt.</b></p>
+<input type="radio" name="q24" value="A"> A) Autism<br>
+<input type="radio" name="q24" value="B"> B) Antisocial Personality Disorder<br>
+<input type="radio" name="q24" value="C"> C) Schizophrenia<br>
+<input type="radio" name="q24" value="D"> D) Bipolar depression<br>
+</div>
+
+<div>
+<p><b>25. Scenario: A person talks extremely fast and doesn’t sleep for 3 days.</b></p>
+<input type="radio" name="q25" value="A"> A) Autism<br>
+<input type="radio" name="q25" value="B"> B) Mania (Bipolar)<br>
+<input type="radio" name="q25" value="C"> C) PTSD<br>
+<input type="radio" name="q25" value="D"> D) OCD<br>
+</div>
+
+<!-- LAST 5 QUESTIONS -->
+
+<div>
+<p><b>26. Autism communication symptoms may include:</b></p>
+<input type="radio" name="q26" value="A"> A) Limited speech<br>
+<input type="radio" name="q26" value="B"> B) Echolalia<br>
+<input type="radio" name="q26" value="C"> C) Difficulty understanding social cues<br>
+<input type="radio" name="q26" value="D"> D) All of the above<br>
+</div>
+
+<div>
+<p><b>27. Schizophrenia may impact behavior by:</b></p>
+<input type="radio" name="q27" value="A"> A) Causing disorganized or bizarre actions<br>
+<input type="radio" name="q27" value="B"> B) Only causing hyperactivity<br>
+<input type="radio" name="q27" value="C"> C) Only changing eating habits<br>
+<input type="radio" name="q27" value="D"> D) None<br>
+</div>
+
+<div>
+<p><b>28. Bipolar disorder affects thinking by:</b></p>
+<input type="radio" name="q28" value="A"> A) Making thoughts race during mania<br>
+<input type="radio" name="q28" value="B"> B) Making thoughts slow during depression<br>
+<input type="radio" name="q28" value="C"> C) Both A and B<br>
+<input type="radio" name="q28" value="D"> D) Neither<br>
+</div>
+
+<div>
+<p><b>29. A person obsessed with water due to sensory fascination likely has:</b></p>
+<input type="radio" name="q29" value="A"> A) Bipolar disorder<br>
+<input type="radio" name="q29" value="B"> B) Autism<br>
+<input type="radio" name="q29" value="C"> C) Schizophrenia<br>
+<input type="radio" name="q29" value="D"> D) None<br>
+</div>
+
+<div>
+<p><b>30. Definitions in mental health are important because:</b></p>
+<input type="radio" name="q30" value="A"> A) They help identify the disorder<br>
+<input type="radio" name="q30" value="B"> B) They allow officers to respond appropriately<br>
+<input type="radio" name="q30" value="C"> C) They explain symptoms<br>
+<input type="radio" name="q30" value="D"> D) All of the above<br>
+</div>
+
+<!-- END OF QUESTIONS -->
+
+<button type="button" onclick="gradeQuiz()">Submit</button>
+</form>
+
+<div id="result" class="result"></div>
+
+</div>
+
+<script>
+const answers = {
+q1:"B", q2:"B", q3:"B", q4:"A", q5:"B",
+q6:"A", q7:"B", q8:"B", q9:"B", q10:"B",
+q11:"B", q12:"B", q13:"A", q14:"A", q15:"C",
+q16:"B", q17:"B", q18:"B", q19:"B", q20:"A",
+q21:"A", q22:"B", q23:"A", q24:"B", q25:"B",
+q26:"D", q27:"A", q28:"C", q29:"B", q30:"D"
+};
+
+function gradeQuiz() {
+  let score = 0;
+  let output = "<h3>Results:</h3>";
+
+  for (let i = 1; i <= 30; i++) {
+    let q = "q" + i;
+    let selected = document.querySelector('input[name="'+q+'"]:checked');
+
+    if (!selected) {
+      output += `<p>Question ${i}: <span style='color:yellow'>No answer selected</span>. Correct: ${answers[q]}</p>`;
+      continue;
+    }
+
+    if (selected.value === answers[q]) {
+      score++;
+      output += `<p>Question ${i}: ✔️ Correct</p>`;
+    } else {
+      output += `<p>Question ${i}: ❌ Wrong — You chose ${selected.value}. Correct: ${answers[q]}</p>`;
+    }
+  }
+
+  output += `<h2>Your Score: ${score}/30</h2>`;
+  document.getElementById("result").innerHTML = output;
+}
+</script>
+
+</body>
+</html>
+
+
